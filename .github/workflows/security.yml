@@ -62,7 +62,7 @@ jobs:
           # holds the versions chosen for older Pythons, which are not installed here.
           pip install --quiet --target "$RUNNER_TEMP/locked" -r requirements.lock
           pip-audit --path "$RUNNER_TEMP/locked"
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 22
       - name: Web app dependencies (npm audit, high and critical)
